@@ -1,9 +1,7 @@
 ###[Home](https://github.com/HawkRidgeSystems/HRS-Main/wiki/)
 
-##Systems
-* [ExpressionEngine](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
-* [Wordpress](https://github.com/HawkRidgeSystems/HRS-Main/wiki/wordpress)
+##[ExpressionEngine](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
+* [EE & HRS](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine#expressionengine--hrs)
+**[Apps Used](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine#apps-uses)
 
-##Plugins
-* Stash
-* Calendar
+##[WordPress](https://github.com/HawkRidgeSystems/HRS-Main/wiki/wordpress)
