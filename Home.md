@@ -6,7 +6,7 @@ Hawk Ridge Systems is the leading SOLIDWORKS reseller for 3D design software, an
 ##Getting Started
 * [EE & HRS](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
   * A small overview of why and how HRS uses EE
-  *[Apps Used](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
+  * [Apps Used](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
     * Apps that the Webteam uses
 * [Read more](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
 
