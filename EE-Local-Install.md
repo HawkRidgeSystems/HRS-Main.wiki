@@ -1,5 +1,7 @@
+Overview on how to install a local testing EE site on your local computer.
+
 #ExpressionEngine Local Install
-Althought we have a testing HRS site, it is a lot more convenient to use a Local installation of ExpressionEngine(EE). 
+Although we have a testing HRS site, it is a lot more convenient to use a Local installation of ExpressionEngine(EE). 
 
 All of the passwords is shared by marketing.
 
