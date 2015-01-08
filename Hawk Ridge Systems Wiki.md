@@ -1,7 +1,3 @@
-Welcome to the Hawk Ridge Systems wiki!
-
-Hawk Ridge Systems - Main Website
-========
 Hawk Ridge Systems is the leading SOLIDWORKS reseller for 3D design software, analysis software, product data management software, and technical communication software.
 
 1 - Expression Engine
