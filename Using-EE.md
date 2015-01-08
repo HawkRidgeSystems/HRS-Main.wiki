@@ -1,23 +1,16 @@
-- [EE Docs](https://ellislab.com/expressionengine/user-guide/)
-- [Calendar Plugin](http://www.solspace.com/docs/calendar/)
-- [Stash Docs](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Stash)
+#Editing Content
+The following will show a simple overview of the methods we use at HRS
 
-- [HRS Logging](http://www.hawkridgesys.com/system)
+##Simple Overview (view EE docs for more)
 
-##Editing Content
+- **Channels** (Control sections of the site )
+  - Banners, Events, News, Products
 
-###Simple Overview (view EE docs for more)
-**Channels** (Control sections of the site )
+- **Channel Fields**
+  - Adds the custom fields to categories
 
-- Banners, Events, News, Products
-
-**Channel Fields**
-
-- Adds the custom fields to categories
-
-**Channel Categories**
-
-- Categories assigned to specific channel
+- **Channel Categories**
+  - Categories assigned to specific channel
 
 
 
@@ -36,3 +29,9 @@ All of the passwords is shared by marketing.
 7. [Install EE](https://ellislab.com/expressionengine/user-guide/installation/installation.html)
 
 This is mostly beneficial for quicker development, but also for SASS based CSS development in combination with LiveReload.
+
+##Docs
+- [EE Docs](https://ellislab.com/expressionengine/user-guide/)
+- [Calendar Plugin](http://www.solspace.com/docs/calendar/)
+- [Stash Docs](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Stash)
+- [HRS Logging](http://www.hawkridgesys.com/system)
