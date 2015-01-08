@@ -1,6 +1,3 @@
-
-#Using ExpressionEngine
-
 - [EE Docs](https://ellislab.com/expressionengine/user-guide/)
 - [Calendar Plugin](http://www.solspace.com/docs/calendar/)
 - [Stash Docs](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Stash)

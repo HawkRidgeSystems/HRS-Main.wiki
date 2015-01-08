@@ -1,5 +1,3 @@
-#ExpressionEngine & HRS
-
 ##History
 HRS has used ExpressionEngine mainly because so many people touch the website to add functionality. The usability of this system is mostly to encompass various amount of tech familiary and to streamline the process of adding and editing HRS content.
 
