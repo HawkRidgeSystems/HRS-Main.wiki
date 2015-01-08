@@ -3,6 +3,8 @@ Hawk Ridge Systems is the leading SOLIDWORKS reseller for 3D design software, an
 #Expression Engine
 [ExpressionEngine](https://ellislab.com/expressionengine/) controls all of our pages, our templates, and our events database, it utilizes PHP but mostly WYSIWYG fields and templates made specifically for our HRS ecosystem.
 
+##Getting Started
+* [HRS & EE](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
 * [Read more](https://github.com/HawkRidgeSystems/HRS-Main/wiki/ExpressionEngine)
 
 
