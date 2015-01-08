@@ -1,7 +1,6 @@
-#Editing Content
 The following will show a simple overview of the methods we use at HRS
 
-##Simple Overview (view EE docs for more)
+#Simple Overview (view EE docs for more)
 
 - **Channels** (Control sections of the site )
   - Banners, Events, News, Products
@@ -14,12 +13,12 @@ The following will show a simple overview of the methods we use at HRS
 
 
 
-##ExpressionEngine Local Install
+#ExpressionEngine Local Install
 Althought we have a testing HRS site, it is a lot more convenient to use a Local installation of ExpressionEngine(EE). 
 
 All of the passwords is shared by marketing.
 
-###Installing
+##Installing
 1. Download Local EE Installation (EllisLab Login)
 2. Download Production HRS Database (MySQL Login)
 3. Download MAMP for Mac 
@@ -30,7 +29,7 @@ All of the passwords is shared by marketing.
 
 This is mostly beneficial for quicker development, but also for SASS based CSS development in combination with LiveReload.
 
-##Docs
+#Docs
 - [EE Docs](https://ellislab.com/expressionengine/user-guide/)
 - [Calendar Plugin](http://www.solspace.com/docs/calendar/)
 - [Stash Docs](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Stash)
