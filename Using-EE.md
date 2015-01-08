@@ -1,6 +1,6 @@
 The following will show a simple overview of the methods we use at HRS
 
-#Simple Overview (view EE docs for more)
+#Simple Overview
 
 - **Channels** (Control sections of the site )
   - Banners, Events, News, Products
