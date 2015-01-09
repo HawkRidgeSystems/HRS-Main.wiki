@@ -5,4 +5,5 @@
 
 ##Using EE
 * [Channels](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Channels)
+* [Content](https://github.com/HawkRidgeSystems/HRS-Main/wiki/Content)
 * [EE Local Install](https://github.com/HawkRidgeSystems/HRS-Main/wiki/EE-Local-Install)
