@@ -55,6 +55,17 @@ The {body} tag will coincide with the *body* field within the "banner" channel.
 
 <br>
 
+#Channel Categories
+
+> EE CP > Admin > Channel Administration > Channel Categories
+
+These are the categories assigned to the channel and they work in a variety of ways. 
+
+The most common way is to separate various channel entries, but also through the method of adding and pulling information to specific pages. 
+
+Also, Channel Categories are used frequently alongside the [Seg2Cat](http://gotolow.com/addons/low-seg2cat) plugin. Which essentially looks at the URL segments and figures out what categories the name is assigned to. This is useful if you want to have reusable and maintainable templates.
+
+
 #Docs
 - [EE Docs](https://ellislab.com/expressionengine/user-guide/)
 - [Calendar Plugin](http://www.solspace.com/docs/calendar/)

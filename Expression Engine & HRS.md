@@ -11,6 +11,11 @@ The development of EE came through two revisions of client focused analytics and
 
 <br>
 
+#HRS Goals
+One of the main goals of using EE is to be as simple as possible for HRS to grow and be maintainable along with scaleable. We have a good backend system, but it can always be improved by minimizing templates, improving SEO, consolidating our images, and assessing any voids that might help up get more leads and revenue. 
+
+<br>
+
 #Why Not Switch to WordPress? 
 At this moment switching the whole system to a wordpress backed system isn't necessary, but possibly in the future. Because wordpress doesn't allow easy access of variables, it is a hindering factor because the marketing, training teams are technically capable of handling various facets of the move. Our connectivity with netsuite is another factor to consider. 
 
