@@ -78,7 +78,7 @@ We use a variety of technologies here at HRS. All of them assure for a seemless 
 
 ![2012](https://raw.githubusercontent.com/wiki/HawkRidgeSystems/HRS-Main/img/2015/01/2012.png)
 
-![2013](https://raw.githubusercontent.com/wiki/HawkRidgeSystems/HRS-Main/img/2015/01/2013.png)
+![2013](https://raw.githubusercontent.com/wiki/HawkRidgeSystems/HRS-Main/img/2015/01/2013.jpg)
 
 ![2014](https://raw.githubusercontent.com/wiki/HawkRidgeSystems/HRS-Main/img/2015/01/2014.png)
 
